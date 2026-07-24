@@ -20,7 +20,7 @@ Core Arduino concepts. Open each `.ino` file in the Arduino IDE, upload it to yo
 
 ## data_types.ino
 
-[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/0uX1oPXYshh/editel?returnTo=%2Fdashboard%2Fcollections%2F9N7jPe0hzDH%2Fall&sharecode=dpqxYBWOX8qfsO_HEO_YOyslfL7eMcqWtDZFXsmhBXo)
+[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/0uX1oPXYshh-datatypes?sharecode=iQjdZe54XhBjF6gPXvL0ycNHu-Y5HvboGRjGXzJNHBk)
 
 **What it does:** Declares the four common variable types and prints them to Serial Monitor.
 
@@ -43,7 +43,7 @@ Core Arduino concepts. Open each `.ino` file in the Arduino IDE, upload it to yo
 
 ## pin_mode.ino
 
-[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/eNoAayAbXja/editel?returnTo=%2Fdashboard%2Fcollections%2F9N7jPe0hzDH%2Fall&sharecode=fY4Ob02Xvwx8YoHmOm9-Tcpa_Nx1v-tv__RDlwLUjJk)
+[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/eNoAayAbXja-pinmode?sharecode=bD_8c8MKcp_oPvMfgI5K0yBSQOPq-qHl8vVIvYFCVO4)
 
 **What it does:** Configures a pin as OUTPUT so it can send signals.
 
@@ -72,7 +72,7 @@ Core Arduino concepts. Open each `.ino` file in the Arduino IDE, upload it to yo
 
 ## digital_write.ino
 
-[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/exfGCDWW5PT/editel?returnTo=%2Fdashboard%2Fcollections%2F9N7jPe0hzDH%2Fall&sharecode=OVhK_nNOylq-RAhySy6-Xw3mvFgOieuf2NzMD9QYLi4)
+[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/exfGCDWW5PT-digitalwrite?sharecode=9-_3TO49lxxDzwr7R9aBr8QCuyLTn1w49iDSO6oM4GY)
 
 **What it does:** Blinks an LED on and off every second.
 
@@ -100,7 +100,7 @@ Core Arduino concepts. Open each `.ino` file in the Arduino IDE, upload it to yo
 
 ## digital_read.ino
 
-[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/4g19QJdwQMn-fabulous-lahdi-blad/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fcollections%2F9N7jPe0hzDH%2Fall&sharecode=UJPAFXLU55b0khINv_pNxNST3-xGY_Vgltu-d3SUeoE)
+[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/4g19QJdwQMn-digitalread?sharecode=MkB6FaGyo09pzS6UytMLcPIAxWLwr5ZNNStiyWE0r0M)
 
 **What it does:** Reads whether a button is pressed or released and prints the result.
 
@@ -161,7 +161,7 @@ Core Arduino concepts. Open each `.ino` file in the Arduino IDE, upload it to yo
 
 ## analog_write.ino
 
-[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/PLACEHOLDER)
+[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/bfwVdc50MmD-analogwrite?sharecode=53q2QbptsalDthyHiH8Oxopjr3FpwfU6gQprpDf_cno)
 
 **What it does:** Sets an LED to a dim brightness using PWM.
 
