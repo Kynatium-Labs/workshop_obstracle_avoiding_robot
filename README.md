@@ -1,56 +1,74 @@
-# Kynatium Labs - Arduino Workshop 1
+# Kynatium Labs — Workshop on Obstacle Avoiding Robot
 
-Welcome to **Workshop 1**, an introductory hands-on repository covering core Arduino programming fundamentals, interfacing with common sensors and actuators, and building functional embedded micro-projects.
+![Arduino](https://shieldcn.dev/badge/Arduino-Uno-blue.svg?logo=arduino)
+![License](https://shieldcn.dev/badge/License-MIT-green.svg)
+![Level](https://shieldcn.dev/badge/Level-Beginner-orange.svg)
+
+Hands-on workshop covering Arduino fundamentals — from blinking an LED to controlling motors with sensors.
 
 ---
 
-## 📁 Repository Directory Layout
-
-The repository is structured into three main modules:
+## What's Inside
 
 ```
 workshop1/
-├── basics/                             # Fundamental C++ & Arduino constructs
-│   ├── basic_structure.ino             # setup() and loop() layout
-│   ├── data_types.ino                  # Data types overview (int, float, char, String)
-│   ├── pin_mode.ino                    # Configuring pin directions with pinMode()
-│   ├── digital_write.ino               # Toggling digital outputs with digitalWrite()
-│   ├── digital_read.ino                # Reading digital inputs with digitalRead()
-│   ├── analog_read.ino                 # Analog to Digital Conversion (ADC)
-│   ├── analog_write.ino                # Pulse Width Modulation (PWM) output
-│   ├── for_loop.ino                    # Iterative control with for loops
-│   └── while_loop.ino                  # Conditional control with while loops
+├── basics/                                # Programming fundamentals
+│   ├── basic_structure.ino                # setup() and loop()
+│   ├── data_types.ino                     # int, float, char, String
+│   ├── pin_mode.ino                       # INPUT vs OUTPUT
+│   ├── digital_write.ino                  # Turning things on/off
+│   ├── digital_read.ino                   # Reading button presses
+│   ├── analog_read.ino                    # Reading sensor values (0-1023)
+│   ├── analog_write.ino                   # PWM / LED brightness
+│   ├── for_loop.ino                       # Counting loops
+│   └── while_loop.ino                     # Conditional loops
 │
-├── sensors_actuators/                  # Sensor & hardware driver modules
-│   ├── active_buzzer.ino               # Active buzzer alert driver
-│   ├── passive_buzzer.ino              # Audio tone generation with tone()
-│   ├── potentiometer.ino               # Potentiometer voltage divider & ADC math
-│   ├── ultrasonic_sensor.ino           # HC-SR04 ultrasonic distance calculation
-│   ├── servo_motor.ino                 # Servo motor positional control
-│   └── l298_motor_driver.ino           # DC Motor control with L298N driver
+├── sensors_actuators/                     # Hardware components
+│   ├── active_buzzer.ino                  # On/off beeping
+│   ├── passive_buzzer.ino                 # Playing tones with tone()
+│   ├── potentiometer.ino                  # Reading knob position
+│   ├── ultrasonic_sensor.ino              # Measuring distance
+│   ├── servo_motor.ino                    # Angle control (0-180°)
+│   └── l298_motor_driver.ino             # DC motor speed & direction
 │
-└── projects/                           # Complete integrated mini-projects
-    ├── project-1-led-blink/            # Basic LED Blink circuit
-    ├── project-2-pot-led-threshold/    # Potentiometer LED threshold controller
-    ├── project-3-button-led-control/   # Push-button controlled LED
-    ├── project-4-ultrasonic-buzzer-alarm/ # Ultrasonic proximity alert system
-    └── project-5-pot-servo-control/    # Potentiometer controlled servo angle
+└── projects/                              # Put it all together
+    ├── project-1-led-blink/               # Blink an LED
+    ├── project-2-pot-led-threshold/       # Knob-controlled LED switch
+    ├── project-3-button-led-control/      # Button-controlled LED
+    ├── project-4-ultrasonic-buzzer-alarm/  # Proximity alarm
+    └── project-5-pot-servo-control/       # Knob-controlled servo
 ```
 
 ---
 
-## 🛠 Required Hardware & Tools
+## Projects
 
-- **Microcontroller**: Arduino Uno R3 / R4 or compatible development board
-- **Sensors**: HC-SR04 Ultrasonic Sensor, 10kΩ Potentiometer
-- **Actuators**: SG90 Micro Servo Motor, Active Buzzer, Passive Buzzer, DC Motors with L298N Driver
-- **General Components**: LEDs, Tactile Push Buttons, 220Ω & 10kΩ Resistors, Breadboard, Jumper Wires
-- **Software**: Arduino IDE 2.x, PlatformIO, or VS Code with Arduino Extension
+| #   | Project                 | What It Does                          | Simulation                                                                                                                             |
+| --- | ----------------------- | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | LED Blink               | Blink an LED every second             | [![Tinkercad](https://shieldcn.dev/badge/Simulate-Tinkercad-orange.svg?variant=outline)](https://www.tinkercad.com/things/PLACEHOLDER) |
+| 2   | Pot LED Threshold       | LED turns on when knob passes halfway | [![Tinkercad](https://shieldcn.dev/badge/Simulate-Tinkercad-orange.svg?variant=outline)](https://www.tinkercad.com/things/PLACEHOLDER) |
+| 3   | Button LED Control      | Press button to light up LED          | [![Tinkercad](https://shieldcn.dev/badge/Simulate-Tinkercad-orange.svg?variant=outline)](https://www.tinkercad.com/things/PLACEHOLDER) |
+| 4   | Ultrasonic Buzzer Alarm | Buzzer sounds when object < 10cm      | [![Tinkercad](https://shieldcn.dev/badge/Simulate-Tinkercad-orange.svg?variant=outline)](https://www.tinkercad.com/things/PLACEHOLDER) |
+| 5   | Pot Servo Control       | Turn knob to move servo 0°–180°       | [![Tinkercad](https://shieldcn.dev/badge/Simulate-Tinkercad-orange.svg?variant=outline)](https://www.tinkercad.com/things/PLACEHOLDER) |
 
 ---
 
-## 🚀 Getting Started
+## Hardware You'll Need
 
-1. Open any `.ino` sketch from `basics/`, `sensors_actuators/`, or inside `projects/` using the **Arduino IDE**.
-2. Select your target board (`Tools -> Board -> Arduino Uno`) and serial port (`Tools -> Port`).
-3. Click **Upload** to compile and upload the program to your microcontroller.
+| Category  | Components                                                          |
+| --------- | ------------------------------------------------------------------- |
+| Board     | Arduino Uno R3/R4 or compatible                                     |
+| Sensors   | HC-SR04 ultrasonic sensor, 10kΩ potentiometer                       |
+| Actuators | SG90 servo, active buzzer, passive buzzer, DC motor + L298N driver  |
+| Basics    | LEDs, push buttons, 220Ω & 10kΩ resistors, breadboard, jumper wires |
+
+---
+
+## Getting Started
+
+1. Install the [Arduino IDE](https://www.arduino.cc/en/software)
+2. Open any `.ino` file
+3. Select your board: **Tools → Board → Arduino Uno**
+4. Select your port: **Tools → Port**
+5. Click **Upload**
+6. For serial output sketches, open **Tools → Serial Monitor** (set to 9600 baud)
