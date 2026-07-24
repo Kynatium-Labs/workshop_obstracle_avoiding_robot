@@ -1,15 +1,34 @@
-# Project 2: Potentiometer LED Threshold Controller
+# Project 2: Potentiometer LED Threshold
 
-Reads an analog potentiometer on pin `A0`, converts the raw ADC value to a voltage range (0.0V - 5.0V), and turns ON an LED on Pin 5 when the input voltage reaches or exceeds 2.5V.
+Turn a knob to control an LED — it lights up when the knob passes halfway.
 
-## Components Required
+[![Simulate on Tinkercad](https://img.shields.io/badge/Simulate-Tinkercad-orange)](https://www.tinkercad.com/things/PLACEHOLDER)
+
+## How It Works
+
+1. Read the potentiometer's analog value (0–1023) on pin A0
+2. Convert it to voltage: `ADC * (5.0 / 1023.0)` → gives 0.0V to 5.0V
+3. If voltage ≥ 2.5V (knob past halfway) → LED **on**
+4. If voltage < 2.5V → LED **off**
+
+## Components
+
 - Arduino Uno
-- 10kΩ Potentiometer
-- LED & 220Ω Resistor
-- Breadboard & Jumpers
+- 10kΩ potentiometer
+- LED + 220Ω resistor
+- Breadboard + jumper wires
 
-## Pinout Map
-- **Potentiometer VCC / GND** -> 5V & GND
-- **Potentiometer Wiper (Middle Pin)** -> **A0**
-- **LED Anode** -> **Pin 5**
-- **LED Cathode** -> **GND**
+## Wiring
+
+| Component | Connect To |
+|---|---|
+| Potentiometer outer pins | 5V and GND |
+| Potentiometer middle pin (wiper) | A0 |
+| LED long leg (+) | 220Ω resistor → Pin 5 |
+| LED short leg (−) | GND |
+
+## What You'll Learn
+
+- `analogRead()` — reading a value from 0 to 1023
+- Converting ADC values to real-world voltage
+- Using `if/else` to make decisions based on sensor input

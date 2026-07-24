@@ -1,4 +1,13 @@
-// Project 2: Potentiometer Voltage Controlled LED Threshold Switch
+// Project 2: Potentiometer LED Threshold - Turn on LED when knob passes halfway
+
+// Hardware: 10k ohm potentiometer, LED + 220 ohm resistor
+// Pins: Potentiometer wiper on A0, LED on Pin 5
+
+// How it works:
+// 1. Read the potentiometer's analog value (0-1023)
+// 2. Convert it to voltage (0.0V - 5.0V)
+// 3. If voltage >= 2.5V (knob past halfway), turn LED on
+// 4. Otherwise, turn LED off
 
 int ledPin = 5;
 int potPin = A0;

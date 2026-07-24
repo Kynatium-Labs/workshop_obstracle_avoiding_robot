@@ -1,4 +1,16 @@
-// Project 4: Ultrasonic Distance Buzzer Alarm
+// Project 4: Ultrasonic Buzzer Alarm - Sound alarm when something gets too close
+
+// Hardware: HC-SR04 ultrasonic sensor, active buzzer
+// Pins: Trig on Pin 9, Echo on Pin 10, Buzzer on Pin 8
+
+// How it works:
+// 1. Send an ultrasonic pulse and measure the echo time
+// 2. Convert echo time to distance in centimeters
+// 3. If distance <= 10cm, turn buzzer on (object too close!)
+// 4. Otherwise, keep buzzer off
+
+// Key functions:
+// - pulseIn(pin, HIGH) : measure how long the echo takes (microseconds)
 
 int trigPin = 9;
 int echoPin = 10;

@@ -1,15 +1,35 @@
-# Project 5: Potentiometer Servo Motor Controller
+# Project 5: Potentiometer Servo Control
 
-Maps the 10-bit analog input from a potentiometer (0-1023) to a 0°-180° angular position on a servo motor using Arduino's `map()` function.
+Turn a knob to control the angle of a servo motor — knob left = 0°, knob right = 180°.
 
-## Components Required
+[![Simulate on Tinkercad](https://img.shields.io/badge/Simulate-Tinkercad-orange)](https://www.tinkercad.com/things/PLACEHOLDER)
+
+## How It Works
+
+1. Read the potentiometer value on A0 (0–1023)
+2. `map()` converts that range to servo angles (0–180°)
+3. `myServo.write(angle)` moves the servo to match the knob position
+4. Updates continuously — the servo follows the knob in real time
+
+## Components
+
 - Arduino Uno
-- Servo Motor (e.g. SG90)
-- 10kΩ Potentiometer
-- Breadboard & Jumpers
+- 10kΩ potentiometer
+- Servo motor (e.g. SG90)
+- Breadboard + jumper wires
 
-## Pinout Map
-- **Potentiometer Wiper** -> **A0**
-- **Servo Signal (Orange/Yellow)** -> **Pin 9**
-- **Servo VCC (Red)** -> 5V
-- **Servo GND (Brown/Black)** -> **GND**
+## Wiring
+
+| Component | Connect To |
+|---|---|
+| Potentiometer outer pins | 5V and GND |
+| Potentiometer middle pin (wiper) | A0 |
+| Servo signal (orange/yellow) | Pin 9 |
+| Servo VCC (red) | 5V |
+| Servo GND (brown/black) | GND |
+
+## What You'll Learn
+
+- `map(value, fromLow, fromHigh, toLow, toHigh)` — rescaling a number from one range to another
+- Combining analog input with servo output
+- The `<Servo.h>` library
