@@ -2,7 +2,7 @@
 
 Press a button to turn on an LED. Release it to turn it off.
 
-[![Simulate on Tinkercad](https://img.shields.io/badge/Simulate-Tinkercad-orange)](https://www.tinkercad.com/things/PLACEHOLDER)
+[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/PLACEHOLDER)
 
 ## How It Works
 

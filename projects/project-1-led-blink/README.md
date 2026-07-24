@@ -2,7 +2,7 @@
 
 Turn an LED on and off every second — the "Hello World" of Arduino.
 
-[![Simulate on Tinkercad](https://img.shields.io/badge/Simulate-Tinkercad-orange)](https://www.tinkercad.com/things/PLACEHOLDER)
+[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/PLACEHOLDER)
 
 ## How It Works
 

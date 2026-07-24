@@ -11,7 +11,7 @@ Hands-on workshop covering Arduino fundamentals — from blinking an LED to cont
 ## What's Inside
 
 ```
-workshop1/
+workshop_obstracle_avoiding_robot/
 ├── basics/                                # Programming fundamentals
 │   ├── basic_structure.ino                # setup() and loop()
 │   ├── data_types.ino                     # int, float, char, String

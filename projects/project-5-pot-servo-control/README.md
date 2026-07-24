@@ -2,7 +2,7 @@
 
 Turn a knob to control the angle of a servo motor — knob left = 0°, knob right = 180°.
 
-[![Simulate on Tinkercad](https://img.shields.io/badge/Simulate-Tinkercad-orange)](https://www.tinkercad.com/things/PLACEHOLDER)
+[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/PLACEHOLDER)
 
 ## How It Works
 

@@ -16,6 +16,7 @@
 
 void setup() {
   pinMode(LED_PIN, OUTPUT); // Pin 7 will send signals (e.g. to an LED)
+  digitalWrite(LED_PIN, HIGH);   // Turn the LED on
 }
 
 void loop() {

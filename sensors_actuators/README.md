@@ -6,6 +6,8 @@ How to use common hardware components with Arduino. Each file is a standalone sk
 
 ## active_buzzer.ino
 
+[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/PLACEHOLDER)
+
 **What it does:** Beeps a buzzer on and off every half second.
 
 **Hardware:** Active buzzer module  
@@ -18,9 +20,18 @@ How to use common hardware components with Arduino. Each file is a standalone sk
 
 **Active vs Passive:** An active buzzer makes sound the moment you power it. A passive buzzer needs you to send it a frequency (see below).
 
+**Wiring:**
+
+| Component | Pin / Connection |
+|---|---|
+| Buzzer (+) | Pin 8 |
+| Buzzer (−) | GND |
+
 ---
 
 ## passive_buzzer.ino
+
+[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/PLACEHOLDER)
 
 **What it does:** Plays a 1000 Hz tone through a buzzer.
 
@@ -37,9 +48,18 @@ How to use common hardware components with Arduino. Each file is a standalone sk
 - `tone(pin, frequency)` — play a sound at the given Hz
 - `noTone(pin)` — stop the sound
 
+**Wiring:**
+
+| Component | Pin / Connection |
+|---|---|
+| Buzzer (+) | Pin 8 |
+| Buzzer (−) | GND |
+
 ---
 
 ## potentiometer.ino
+
+[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/PLACEHOLDER)
 
 **What it does:** Reads a knob position and displays the voltage on Serial Monitor.
 
@@ -55,9 +75,19 @@ How to use common hardware components with Arduino. Each file is a standalone sk
 **Key functions:**
 - `analogRead(pin)` — read the analog voltage as 0–1023
 
+**Wiring:**
+
+| Component | Pin / Connection |
+|---|---|
+| Potentiometer left pin | GND |
+| Potentiometer middle pin (wiper) | A0 |
+| Potentiometer right pin | 5V |
+
 ---
 
 ## ultrasonic_sensor.ino
+
+[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/PLACEHOLDER)
 
 **What it does:** Measures the distance to the nearest object in centimeters.
 
@@ -74,9 +104,20 @@ How to use common hardware components with Arduino. Each file is a standalone sk
 - `pulseIn(pin, HIGH)` — wait for a pulse on a pin and return its duration in microseconds
 - `delayMicroseconds(n)` — pause for n microseconds (1000× shorter than `delay()`)
 
+**Wiring:**
+
+| HC-SR04 Pin | Connect To |
+|---|---|
+| VCC | 5V |
+| Trig | Pin 9 |
+| Echo | Pin 10 |
+| GND | GND |
+
 ---
 
 ## servo_motor.ino
+
+[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/PLACEHOLDER)
 
 **What it does:** Sweeps a servo motor back and forth from 0° to 180°.
 
@@ -95,6 +136,7 @@ How to use common hardware components with Arduino. Each file is a standalone sk
 - `myServo.write(angle)` — move the servo to an angle (0–180)
 
 **Wiring:**
+
 | Servo Wire | Connect To |
 |---|---|
 | Signal (orange/yellow) | Pin 9 |
@@ -104,6 +146,8 @@ How to use common hardware components with Arduino. Each file is a standalone sk
 ---
 
 ## l298_motor_driver.ino
+
+[![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/PLACEHOLDER)
 
 **What it does:** Spins a DC motor forward, stops, then spins backward at half speed.
 
@@ -122,6 +166,7 @@ How to use common hardware components with Arduino. Each file is a standalone sk
 - `analogWrite(enablePin, speed)` — set motor speed 0–255
 
 **Wiring:**
+
 | L298N Pin | Connect To |
 |---|---|
 | IN1 | Pin 3 |

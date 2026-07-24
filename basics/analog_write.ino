@@ -1,7 +1,7 @@
 // Analog Write (PWM) - Control LED brightness with a value from 0 to 255
 
 // Hardware: LED + 220 ohm resistor
-// Pins: LED on Pin 7
+// Pins: LED on Pin 6
 
 // How it works:
 // 1. analogWrite() sends a PWM (Pulse Width Modulation) signal
@@ -12,7 +12,7 @@
 // Key functions:
 // - analogWrite(pin, value) : output a PWM signal (0-255)
 
-#define LED_PIN 7
+#define LED_PIN 6
 
 void setup() {
   pinMode(LED_PIN, OUTPUT);
