@@ -47,7 +47,7 @@ Core Arduino concepts. Open each `.ino` file in the Arduino IDE, upload it to yo
 
 **What it does:** Configures a pin as OUTPUT so it can send signals.
 
-**Hardware:** LED + 220Ω resistor (optional)  
+**Hardware:** LED + 220Ω resistor (optional)
 **Pins:** LED on Pin 7
 
 **How it works:**
@@ -76,7 +76,7 @@ Core Arduino concepts. Open each `.ino` file in the Arduino IDE, upload it to yo
 
 **What it does:** Blinks an LED on and off every second.
 
-**Hardware:** LED + 220Ω resistor  
+**Hardware:** LED + 220Ω resistor
 **Pins:** LED on Pin 7
 
 **How it works:**
@@ -98,13 +98,15 @@ Core Arduino concepts. Open each `.ino` file in the Arduino IDE, upload it to yo
 | LED Anode (+)   | 220Ω resistor → Pin 7 |
 | LED Cathode (−) | GND                   |
 
+---
+
 ## digital_read.ino
 
 [![Tinkercad](https://shieldcn.dev/badge/Tinkercad-Simulate-orange.svg?variant=outline&size=sm&logo=autodesk)](https://www.tinkercad.com/things/4g19QJdwQMn-digitalread?sharecode=MkB6FaGyo09pzS6UytMLcPIAxWLwr5ZNNStiyWE0r0M)
 
 **What it does:** Reads whether a button is pressed or released and prints the result.
 
-**Hardware:** Tactile push button (no external resistor needed)  
+**Hardware:** Tactile push button (no external resistor needed)
 **Pins:** Button on Pin 2
 
 **How it works:**
@@ -135,7 +137,7 @@ Core Arduino concepts. Open each `.ino` file in the Arduino IDE, upload it to yo
 
 **What it does:** Reads a sensor's voltage as a number from 0 to 1023.
 
-**Hardware:** Any analog sensor (potentiometer, light sensor, etc.)  
+**Hardware:** Any analog sensor (potentiometer, light sensor, etc.)
 **Pins:** Sensor on A0
 
 **How it works:**
@@ -165,7 +167,7 @@ Core Arduino concepts. Open each `.ino` file in the Arduino IDE, upload it to yo
 
 **What it does:** Sets an LED to a dim brightness using PWM.
 
-**Hardware:** LED + 220Ω resistor  
+**Hardware:** LED + 220Ω resistor
 **Pins:** LED on Pin 6
 
 **How it works:**
@@ -188,11 +190,16 @@ Core Arduino concepts. Open each `.ino` file in the Arduino IDE, upload it to yo
 
 ---
 
-## for_loop.ino
+## for_loop.c
 
-**What it does:** Prints numbers 0 through 9 to the Serial Monitor.
+**What it does:** Prints numbers 0 through 9 to the terminal.
 
-**Hardware:** None (serial monitor only)
+**Hardware:** None — this is a plain C file, not an Arduino sketch. No board, no IDE upload. It runs on your computer to teach loop syntax before you use it on hardware.
+
+**How to run it:**
+
+- **Linux/macOS terminal (free, no install beyond `gcc`):** `gcc for_loop.c -o for_loop && ./for_loop`
+- **No compiler installed / Windows without setup:** paste the code into a free online compiler such as [OnlineGDB](https://www.onlinegdb.com/online_c_compiler) or [Replit](https://replit.com/) and run it there.
 
 **How it works:**
 
@@ -205,11 +212,13 @@ Core Arduino concepts. Open each `.ino` file in the Arduino IDE, upload it to yo
 
 ---
 
-## while_loop.ino
+## while_loop.c
 
-**What it does:** Counts down from 10 to 1 in the Serial Monitor.
+**What it does:** Counts down from 10 to 1 in the terminal.
 
-**Hardware:** None (serial monitor only)
+**Hardware:** None — plain C file, not an Arduino sketch. Same as `for_loop.c` above: no board, no upload, just loop syntax.
+
+**How to run it:** Same as `for_loop.c` — `gcc while_loop.c -o while_loop && ./while_loop`, or paste into [OnlineGDB](https://www.onlinegdb.com/online_c_compiler) / [Replit](https://replit.com/).
 
 **How it works:**
 
@@ -217,3 +226,5 @@ Core Arduino concepts. Open each `.ino` file in the Arduino IDE, upload it to yo
 2. As long as `i > 0`, print it and subtract 1
 3. When `i` hits 0, the condition is false and the loop stops
 4. Use `while` when you don't know in advance how many times to loop; use `for` when you do
+
+---
